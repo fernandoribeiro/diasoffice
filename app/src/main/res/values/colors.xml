@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FeraFlix: preto total na janela de lançamento, sem flash na abertura. -->
+    <color name="owntv_window_bg">#000000</color>
+    <color name="feraflix_green">#39FF14</color>
+    <color name="feraflix_green_dark">#00E676</color>
+    <color name="feraflix_bg">#0A0A0A</color>
+</resources>
